@@ -1,6 +1,6 @@
 # 💫 About Me:
 🔭 I’m currently working on IT operations, an e-commerce site and a mobile app<br>👯 I’m looking to collaborate on Flutter & React Native apps and e-commerce integrations<br>🤝 I’m looking for help with advanced cloud infrastructure on AWS<br>🌱 I’m currently learning ISO/IEC 27001 (Lead Auditor)<br>💬 Ask me about Flutter, React Native, IT support, POS systems, payment gateways & DNS<br>⚡ Fun fact: I’m also into graphic design, so I care how an app looks, not just how it works
-
+ 
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@_p30i) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mugtaba-ahmed-127b1224a/) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/@mogv97) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@El-MugtabaAhmed) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mog.v97@gmail.com) 
