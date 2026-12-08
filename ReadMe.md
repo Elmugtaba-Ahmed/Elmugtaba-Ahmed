@@ -1,3 +1,8 @@
+<h1 align="center"> Hello, <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" 
+         alt="Waving hand animated gif"
+         height="45"
+         width="45" /> I'm Mugtaba Ahmed</h1>
+
 # 💫 About Me:
 🔭 I’m currently working on IT operations, an e-commerce site and a mobile app<br>👯 I’m looking to collaborate on Flutter & React Native apps and e-commerce integrations<br>🤝 I’m looking for help with advanced cloud infrastructure on AWS<br>🌱 I’m currently learning ISO/IEC 27001 (Lead Auditor)<br>💬 Ask me about Flutter, React Native, IT support, POS systems, payment gateways & DNS<br>⚡ Fun fact: I’m also into graphic design, so I care how an app looks, not just how it works
  
